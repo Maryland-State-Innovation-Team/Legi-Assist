@@ -1,0 +1,54 @@
+[
+  {
+    "BillNumber": "HB2000",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "SB2000",
+    "SponsorPrimary": "Delegate Allen",
+    "Sponsors": [
+      {
+        "Name": "Delegate Allen"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 1",
+    "Status": "In the House - First Reading Government, Labor, and Elections",
+    "CommitteePrimaryOrigin": "Government, Labor, and Elections",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-01-13",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": null,
+    "ReportActionHouseOfOrigin": "",
+    "SecondReadingDateHouseOfOrigin": null,
+    "SecondReadingActionHouseOfOrigin": "",
+    "ThirdReadingDateHouseOfOrigin": null,
+    "ThirdReadingActionHouseOfOrigin": "",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "c1",
+        "Name": "Corporations and Associations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Pre-Filed",
+    "BillVersion": "",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-08T22:25:06.790"
+  }
+]

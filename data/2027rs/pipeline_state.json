@@ -1,0 +1,20 @@
+{
+  "HB2000": {
+    "first_seen": "2026-12-09T05:05:58.720754",
+    "last_updated": "2026-12-09T05:05:59.204484",
+    "last_seen": "2026-12-09T05:05:59.204484",
+    "needs_download": false,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {
+      "amendments": []
+    },
+    "qa_results": null,
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": null,
+    "last_updated_local": "2026-12-09T05:05:59.205946",
+    "bill_hash": "ddb229a5ea2e18ab161aaf21e26dddca"
+  }
+}
