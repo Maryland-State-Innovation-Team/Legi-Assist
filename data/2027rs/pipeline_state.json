@@ -16,5 +16,37 @@
     "qa_input_hash": null,
     "last_updated_local": "2026-12-09T05:05:59.205946",
     "bill_hash": "ddb229a5ea2e18ab161aaf21e26dddca"
+  },
+  "HB2001": {
+    "first_seen": "2026-12-10T05:06:51.354335",
+    "last_updated": "2026-12-10T05:06:51.518905",
+    "last_seen": "2026-12-10T05:06:51.518905",
+    "needs_download": false,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {
+      "amendments": []
+    },
+    "qa_results": null,
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": null,
+    "last_updated_local": "2026-12-10T05:07:06.972228",
+    "bill_hash": "c7af1a9b04bf0c081a3d7fc51e0e7a2f"
+  },
+  "SB2001": {
+    "first_seen": "2026-12-10T05:06:51.519790",
+    "last_updated": "2026-12-10T05:06:51.519790",
+    "last_seen": null,
+    "needs_download": true,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {},
+    "qa_results": null,
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": null
   }
 }
