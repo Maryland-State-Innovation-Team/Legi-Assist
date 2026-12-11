@@ -49,10 +49,18 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-09T22:00:12.110",
+    "StatusCurrentAsOf": "2026-12-10T22:45:11.113",
     "first_seen": "2026-12-09T05:05:58.720754",
-    "last_updated": "2026-12-09T05:05:59.204484",
-    "has_fiscal_note": false
+    "last_updated": "2026-12-11T05:06:25.663655",
+    "has_fiscal_note": false,
+    "bill_summary": "Codifies statutory requirements governing close corporations and religious corporations. Requires a close corporation to maintain at least one director until an election to have no board takes effect. Specifies the effective timing and directorship cessation for an election to eliminate a board of directors. Requires church trustees to file articles of incorporation with the Department of Assessments and Taxation. Mandates the immediate conveyance of church assets held in trust to a newly formed religious corporation. Authorizes religious corporation trustees to manage, purchase, lease, mortgage, and convey corporate assets.",
+    "start_year": 2027,
+    "end_year": null,
+    "funding": null,
+    "responsible_party": "State Department of Assessments and Taxation",
+    "stakeholders": "close corporations, close corporation directors, church trustees, and religious corporations",
+    "fiscal_impact_summary": null,
+    "agency_relevance": []
   },
   {
     "BillNumber": "HB2001",
@@ -101,13 +109,52 @@
     ],
     "NarrowSubjects": null,
     "BillType": "Regular",
-    "BillVersion": "",
+    "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-09T22:00:12.110",
+    "StatusCurrentAsOf": "2026-12-10T22:45:11.113",
     "first_seen": "2026-12-10T05:06:51.354335",
-    "last_updated": "2026-12-10T05:06:51.518905",
-    "has_fiscal_note": false
+    "last_updated": "2026-12-11T05:06:25.828880",
+    "has_fiscal_note": false,
+    "bill_summary": "Restricts the disclosure of confidential records by public agencies without written consent or when prohibited by federal law. Prohibits disclosing the identity of an abuse reporter or individuals whose safety would be endangered. Authorizes designated adults, courts, or custodian agencies to consent when a person in interest is not reasonably available. Permits public agencies to share specific service data with the Children's Cabinet without consent for planning and evaluation. Prohibits the Children's Cabinet from redisclosing information in any form that reveals a service recipient's identity.",
+    "start_year": 2027,
+    "end_year": null,
+    "funding": null,
+    "responsible_party": "Department of Human Services; Children's Cabinet; Maryland Department of Health; Department of Juvenile Services",
+    "stakeholders": "Minors receiving public services, persons in interest, reporters of abuse or neglect, and State and local public agencies",
+    "fiscal_impact_summary": null,
+    "agency_relevance": [
+      {
+        "agency_name": "Department of Human Services",
+        "is_relevant": true,
+        "relevance_explanation": "The bill amends the Human Services Article regarding child protective services records and confidentiality, specifically authorizing local departments of social services under DHS to consent to the release of records for minors in their care and custody.",
+        "relevance_rating": 5
+      },
+      {
+        "agency_name": "Department of Juvenile Services",
+        "is_relevant": true,
+        "relevance_explanation": "The bill explicitly authorizes the Department of Juvenile Services to consent in writing to the release of information or records regarding a minor who is in its care and custody.",
+        "relevance_rating": 4
+      },
+      {
+        "agency_name": "Department of Health",
+        "is_relevant": true,
+        "relevance_explanation": "The bill explicitly authorizes the Maryland Department of Health to consent in writing to the release of records and confidential information regarding a minor in its care and custody.",
+        "relevance_rating": 4
+      },
+      {
+        "agency_name": "Governor's Office for Children",
+        "is_relevant": true,
+        "relevance_explanation": "The bill contains provisions governing the disclosure of child services data to the Children's Cabinet and restricts the use of such information to planning, budgeting, evaluation, and analysis, which directly implicates the Governor's Office for Children.",
+        "relevance_rating": 4
+      },
+      {
+        "agency_name": "Administrative Office of the Courts",
+        "is_relevant": true,
+        "relevance_explanation": "The bill authorizes courts with jurisdiction over parent-child relationships to consent in writing to the release of records regarding a minor when the person in interest is unavailable.",
+        "relevance_rating": 2
+      }
+    ]
   },
   {
     "BillNumber": "SB2001",
@@ -159,9 +206,30 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-09T22:00:12.110",
+    "StatusCurrentAsOf": "2026-12-10T22:45:11.113",
     "first_seen": "2026-12-10T05:06:51.519790",
-    "last_updated": "2026-12-10T05:06:51.519790",
-    "has_fiscal_note": false
+    "last_updated": "2026-12-11T05:06:25.991366",
+    "has_fiscal_note": false,
+    "bill_summary": "Establishes alcoholic beverage license quotas, distance requirements from accredited schools, and Class B-BLX license standards. Limits off-sale licenses to one per 1,350 residents generally and one per 2,700 in the sixth district. Authorizes the Board to hold relinquished or revoked licenses in abeyance for up to one year. Prohibits on-sale premises within 500 feet and off-sale premises within 1,000 feet of accredited schools. Authorizes Class B-BLX luxury restaurant licenses for venues with 150 seats and a $550,000 minimum capital investment. Caps ownership interests at six Class B-BLX licenses and sets the annual license fee at $2,400.",
+    "start_year": 2027,
+    "end_year": null,
+    "funding": null,
+    "responsible_party": "Board of License Commissioners for Prince George's County",
+    "stakeholders": "Alcoholic beverage license holders, luxury restaurant operators, and accredited schools in Prince George's County",
+    "fiscal_impact_summary": null,
+    "agency_relevance": [
+      {
+        "agency_name": "Comptroller of Maryland",
+        "is_relevant": true,
+        "relevance_explanation": "The Comptroller of Maryland is responsible for state-level regulation and oversight of the alcoholic beverage industry, making state-level updates to alcoholic beverage licensing laws relevant to its regulatory scope.",
+        "relevance_rating": 2
+      },
+      {
+        "agency_name": "Department of Education",
+        "is_relevant": true,
+        "relevance_explanation": "The bill references schools accredited by the State Board of Education for establishing geographic buffer zones and distance restrictions for alcoholic beverages licensed establishments.",
+        "relevance_rating": 1
+      }
+    ]
   }
 ]

@@ -49,7 +49,7 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-09T22:00:12.110"
+    "StatusCurrentAsOf": "2026-12-10T22:45:11.113"
   },
   {
     "BillNumber": "HB2001",
@@ -98,10 +98,10 @@
     ],
     "NarrowSubjects": null,
     "BillType": "Regular",
-    "BillVersion": "",
+    "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-09T22:00:12.110"
+    "StatusCurrentAsOf": "2026-12-10T22:45:11.113"
   },
   {
     "BillNumber": "SB2001",
@@ -153,6 +153,6 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-09T22:00:12.110"
+    "StatusCurrentAsOf": "2026-12-10T22:45:11.113"
   }
 ]
