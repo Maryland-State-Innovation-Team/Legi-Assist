@@ -11,13 +11,170 @@
     ],
     "Synopsis": "",
     "Title": "ITO Testing for 2027 Legislative Session Bill 1",
-    "Status": "In the House - Hearing 12/10 at 10:00 a.m.",
+    "Status": "In the House - Favorable with Amendments Report by Government, Labor, and Elections",
     "CommitteePrimaryOrigin": "Government, Labor, and Elections",
     "CommitteeSecondaryOrigin": "",
     "CommitteePrimaryOpposite": "",
     "CommitteeSecondaryOpposite": "",
     "FirstReadingDateHouseOfOrigin": "2027-01-13",
     "HearingDateTimePrimaryHouseOfOrigin": "2027-12-10T10:00:00",
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": "2027-12-15",
+    "ReportActionHouseOfOrigin": "Favorable with Amendments",
+    "SecondReadingDateHouseOfOrigin": null,
+    "SecondReadingActionHouseOfOrigin": "",
+    "ThirdReadingDateHouseOfOrigin": null,
+    "ThirdReadingActionHouseOfOrigin": "",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "c1",
+        "Name": "Corporations and Associations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Pre-Filed",
+    "BillVersion": "F",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987",
+    "first_seen": "2026-12-09T05:05:58.720754",
+    "last_updated": "2026-12-16T05:04:21.811581",
+    "has_fiscal_note": false,
+    "bill_summary": "Codifies statutory requirements governing close corporations and religious corporations. Requires a close corporation to maintain at least one director until an election to have no board takes effect. Specifies the effective timing and directorship cessation for an election to eliminate a board of directors. Requires church trustees to file articles of incorporation with the Department of Assessments and Taxation. Mandates the immediate conveyance of church assets held in trust to a newly formed religious corporation. Authorizes religious corporation trustees to manage, purchase, lease, mortgage, and convey corporate assets.",
+    "start_year": 2027,
+    "end_year": null,
+    "funding": null,
+    "responsible_party": "State Department of Assessments and Taxation",
+    "stakeholders": "close corporations, close corporation directors, church trustees, and religious corporations",
+    "fiscal_impact_summary": null,
+    "agency_relevance": []
+  },
+  {
+    "BillNumber": "HB2001",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "",
+    "SponsorPrimary": "Delegate Allen",
+    "Sponsors": [
+      {
+        "Name": "Delegate Allen"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 7",
+    "Status": "In the House - Third Reading Passed (120-2)",
+    "CommitteePrimaryOrigin": "Health",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-12-09",
+    "HearingDateTimePrimaryHouseOfOrigin": "2027-12-09T13:00:00",
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": "2027-12-15",
+    "ReportActionHouseOfOrigin": "Favorable",
+    "SecondReadingDateHouseOfOrigin": "2027-12-15",
+    "SecondReadingActionHouseOfOrigin": "Passed",
+    "ThirdReadingDateHouseOfOrigin": "2027-12-15",
+    "ThirdReadingActionHouseOfOrigin": "Passed",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "d5",
+        "Name": "Human Relations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Regular",
+    "BillVersion": "T",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987",
+    "first_seen": "2026-12-10T05:06:51.354335",
+    "last_updated": "2026-12-16T05:04:22.357789",
+    "has_fiscal_note": false,
+    "bill_summary": "Restricts the disclosure of confidential public agency records and child protective services records. Prohibits disclosure when barred by federal law or when required written consent is absent. Establishes who may consent to record releases when a person in interest is not reasonably available. Authorizes public agencies to disclose specified child service information to the Children's Cabinet without consent for planning and budgeting. Prohibits the Children's Cabinet from redisclosing information in any form that reveals a recipient's identity.",
+    "start_year": 2027,
+    "end_year": null,
+    "funding": null,
+    "responsible_party": "Department of Human Services; Children's Cabinet; Maryland Department of Health; Department of Juvenile Services",
+    "stakeholders": "Children receiving state or local agency services, persons in interest, reporters of child abuse or neglect, and public agency personnel",
+    "fiscal_impact_summary": null,
+    "agency_relevance": [
+      {
+        "agency_name": "Department of Human Services",
+        "is_relevant": true,
+        "relevance_explanation": "House Bill 2001 amends the Human Services Article regarding the disclosure and confidentiality of child protective services records and records held by local departments of social services, which operate under the Department of Human Services.",
+        "relevance_rating": 5
+      },
+      {
+        "agency_name": "Department of Health",
+        "is_relevant": true,
+        "relevance_explanation": "The bill explicitly authorizes the Maryland Department of Health, when it has care and custody of a minor, to consent in writing to the release of certain confidential records when a person in interest is not reasonably available.",
+        "relevance_rating": 3
+      },
+      {
+        "agency_name": "Department of Juvenile Services",
+        "is_relevant": true,
+        "relevance_explanation": "The bill explicitly designates the Department of Juvenile Services, when having care and custody of a minor, as an entity authorized to provide written consent for the disclosure of records when a person in interest is not reasonably available.",
+        "relevance_rating": 3
+      },
+      {
+        "agency_name": "Governor's Office for Children",
+        "is_relevant": true,
+        "relevance_explanation": "The bill addresses disclosures made directly to the Children's Cabinet and sets conditions under which the Children's Cabinet may collect and use service data for planning, budgeting, and evaluation without disclosing recipient identities; the Governor's Office for Children coordinates the Children's Cabinet.",
+        "relevance_rating": 3
+      },
+      {
+        "agency_name": "Administrative Office of the Courts",
+        "is_relevant": true,
+        "relevance_explanation": "The bill specifies that a court with jurisdiction over an action affecting the parent-child relationship of a minor may consent in writing to the release of information or records when the person in interest is not reasonably available.",
+        "relevance_rating": 2
+      }
+    ]
+  },
+  {
+    "BillNumber": "HB2002",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "SB2002",
+    "SponsorPrimary": "Delegate Allen",
+    "Sponsors": [
+      {
+        "Name": "Delegate Allen"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 8",
+    "Status": "In the House - First Reading Judiciary",
+    "CommitteePrimaryOrigin": "Judiciary",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-01-13",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
     "HearingDateTimeSecondaryHouseOfOrigin": null,
     "ReportDateHouseOfOrigin": null,
     "ReportActionHouseOfOrigin": "",
@@ -49,38 +206,51 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-10T22:45:11.113",
-    "first_seen": "2026-12-09T05:05:58.720754",
-    "last_updated": "2026-12-11T05:06:25.663655",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987",
+    "first_seen": "2026-12-16T05:04:22.359011",
+    "last_updated": "2026-12-16T05:04:22.869473",
     "has_fiscal_note": false,
-    "bill_summary": "Codifies statutory requirements governing close corporations and religious corporations. Requires a close corporation to maintain at least one director until an election to have no board takes effect. Specifies the effective timing and directorship cessation for an election to eliminate a board of directors. Requires church trustees to file articles of incorporation with the Department of Assessments and Taxation. Mandates the immediate conveyance of church assets held in trust to a newly formed religious corporation. Authorizes religious corporation trustees to manage, purchase, lease, mortgage, and convey corporate assets.",
+    "bill_summary": "Authorizes insurers, members of insurance holding company systems, and other persons to file disclaimers of affiliation with the Maryland Insurance Commissioner. Relieves disclaiming parties from registration and reporting duties if the Commissioner does not disallow the filing within 30 days. Establishes that failing to timely file required registration statements, summaries, or enterprise risk reports constitutes a statutory violation. Subjects noncompliant insurers to tiered daily financial penalties of up to $5,000 per day. Authorizes the Commissioner to disapprove dividends and order insurer supervision for certain enterprise risk reporting violations.",
     "start_year": 2027,
     "end_year": null,
     "funding": null,
-    "responsible_party": "State Department of Assessments and Taxation",
-    "stakeholders": "close corporations, close corporation directors, church trustees, and religious corporations",
+    "responsible_party": "Maryland Insurance Commissioner",
+    "stakeholders": "authorized insurers, members of insurance holding company systems, and affiliated persons",
     "fiscal_impact_summary": null,
-    "agency_relevance": []
+    "agency_relevance": [
+      {
+        "agency_name": "Maryland Insurance Administration",
+        "is_relevant": true,
+        "relevance_explanation": "House Bill 2002 directly amends the Insurance Article regarding insurance holding company systems, disclaimers of affiliation, reporting requirements, penalties, and supervisory actions under the authority of the Insurance Commissioner.",
+        "relevance_rating": 5
+      },
+      {
+        "agency_name": "Office of Administrative Hearings",
+        "is_relevant": true,
+        "relevance_explanation": "The bill provides that a disclaiming party may request an administrative hearing upon disallowance of an affiliation disclaimer, which may be referred to or adjudicated by the Office of Administrative Hearings.",
+        "relevance_rating": 2
+      }
+    ]
   },
   {
-    "BillNumber": "HB2001",
+    "BillNumber": "HB2003",
     "ChapterNumber": "",
     "CrossfileBillNumber": "",
-    "SponsorPrimary": "Delegate Allen",
+    "SponsorPrimary": "Delegate Amprey",
     "Sponsors": [
       {
-        "Name": "Delegate Allen"
+        "Name": "Delegate Amprey"
       }
     ],
     "Synopsis": "",
-    "Title": "ITO Testing for 2027 Legislative Session Bill 7",
-    "Status": "In the House - Hearing 12/09 at 1:00 p.m.",
-    "CommitteePrimaryOrigin": "Health",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 9",
+    "Status": "In the House - First Reading Environment and Transportation",
+    "CommitteePrimaryOrigin": "Environment and Transportation",
     "CommitteeSecondaryOrigin": "",
     "CommitteePrimaryOpposite": "",
     "CommitteeSecondaryOpposite": "",
-    "FirstReadingDateHouseOfOrigin": "2027-12-09",
-    "HearingDateTimePrimaryHouseOfOrigin": "2027-12-09T13:00:00",
+    "FirstReadingDateHouseOfOrigin": "2027-12-11",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
     "HearingDateTimeSecondaryHouseOfOrigin": null,
     "ReportDateHouseOfOrigin": null,
     "ReportActionHouseOfOrigin": "",
@@ -103,8 +273,8 @@
     "ConstitutionalAmendment": false,
     "BroadSubjects": [
       {
-        "Code": "d5",
-        "Name": "Human Relations"
+        "Code": "c9",
+        "Name": "Housing and Community Development"
       }
     ],
     "NarrowSubjects": null,
@@ -112,46 +282,28 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-10T22:45:11.113",
-    "first_seen": "2026-12-10T05:06:51.354335",
-    "last_updated": "2026-12-11T05:06:25.828880",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987",
+    "first_seen": "2026-12-16T05:04:22.870749",
+    "last_updated": "2026-12-16T05:04:23.419468",
     "has_fiscal_note": false,
-    "bill_summary": "Restricts the disclosure of confidential records by public agencies without written consent or when prohibited by federal law. Prohibits disclosing the identity of an abuse reporter or individuals whose safety would be endangered. Authorizes designated adults, courts, or custodian agencies to consent when a person in interest is not reasonably available. Permits public agencies to share specific service data with the Children's Cabinet without consent for planning and evaluation. Prohibits the Children's Cabinet from redisclosing information in any form that reveals a service recipient's identity.",
+    "bill_summary": "Establishes procedures for pre-existing housing authorities to adopt, amend, or restate articles of organization. Authorizes the Housing Commission of Talbot County and the St. Michaels Housing Authority to unite by consolidation or merger. Requires municipal legislative body approval and the filing of articles with the Secretary of State. Prohibits a political subdivision from altering commissioner term lengths or counts in initial articles. Sets commissioner counts and requires appointments by the chief elected official.",
     "start_year": 2027,
     "end_year": null,
     "funding": null,
-    "responsible_party": "Department of Human Services; Children's Cabinet; Maryland Department of Health; Department of Juvenile Services",
-    "stakeholders": "Minors receiving public services, persons in interest, reporters of abuse or neglect, and State and local public agencies",
+    "responsible_party": "Secretary of State",
+    "stakeholders": "pre-existing housing authorities, the Housing Commission of Talbot County, the St. Michaels Housing Authority, and local governing bodies in the Town of Easton and Town of St. Michaels",
     "fiscal_impact_summary": null,
     "agency_relevance": [
       {
-        "agency_name": "Department of Human Services",
+        "agency_name": "Secretary of State",
         "is_relevant": true,
-        "relevance_explanation": "The bill amends the Human Services Article regarding child protective services records and confidentiality, specifically authorizing local departments of social services under DHS to consent to the release of records for minors in their care and custody.",
+        "relevance_explanation": "The bill mandates the Secretary of State to receive filings of articles of organization, amendments, and restatements for housing authorities, review them for statutory compliance, endorse them as approved, and issue certificates of approval.",
         "relevance_rating": 5
       },
       {
-        "agency_name": "Department of Juvenile Services",
+        "agency_name": "Department of Housing and Community",
         "is_relevant": true,
-        "relevance_explanation": "The bill explicitly authorizes the Department of Juvenile Services to consent in writing to the release of information or records regarding a minor who is in its care and custody.",
-        "relevance_rating": 4
-      },
-      {
-        "agency_name": "Department of Health",
-        "is_relevant": true,
-        "relevance_explanation": "The bill explicitly authorizes the Maryland Department of Health to consent in writing to the release of records and confidential information regarding a minor in its care and custody.",
-        "relevance_rating": 4
-      },
-      {
-        "agency_name": "Governor's Office for Children",
-        "is_relevant": true,
-        "relevance_explanation": "The bill contains provisions governing the disclosure of child services data to the Children's Cabinet and restricts the use of such information to planning, budgeting, evaluation, and analysis, which directly implicates the Governor's Office for Children.",
-        "relevance_rating": 4
-      },
-      {
-        "agency_name": "Administrative Office of the Courts",
-        "is_relevant": true,
-        "relevance_explanation": "The bill authorizes courts with jurisdiction over parent-child relationships to consent in writing to the release of records regarding a minor when the person in interest is unavailable.",
+        "relevance_explanation": "The bill amends the Housing and Community Development Article concerning the governance, structure, consolidation, and organization of local housing authorities, which falls within DHCD's broader subject-matter oversight.",
         "relevance_rating": 2
       }
     ]
@@ -168,13 +320,89 @@
     ],
     "Synopsis": "",
     "Title": "ITO Testing for 2027 Legislative Session Bill 2",
-    "Status": "In the Senate - Hearing 12/10 at 10:00 a.m.",
+    "Status": "In the Senate - Third Reading Passed (30-1)",
     "CommitteePrimaryOrigin": "Judicial Proceedings",
     "CommitteeSecondaryOrigin": "",
     "CommitteePrimaryOpposite": "",
     "CommitteeSecondaryOpposite": "",
     "FirstReadingDateHouseOfOrigin": "2027-12-09",
     "HearingDateTimePrimaryHouseOfOrigin": "2027-12-10T10:00:00",
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": "2027-12-15",
+    "ReportActionHouseOfOrigin": "Favorable",
+    "SecondReadingDateHouseOfOrigin": "2027-12-15",
+    "SecondReadingActionHouseOfOrigin": "Passed",
+    "ThirdReadingDateHouseOfOrigin": "2027-12-15",
+    "ThirdReadingActionHouseOfOrigin": "Passed",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "c1",
+        "Name": "Corporations and Associations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Regular",
+    "BillVersion": "T",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987",
+    "first_seen": "2026-12-10T05:06:51.519790",
+    "last_updated": "2026-12-16T05:04:24.229070",
+    "has_fiscal_note": true,
+    "bill_summary": "Regulates alcoholic beverages license quotas, distance restrictions, and luxury restaurant licenses in Dorchester County. Limits off-sale licenses to one per 1,350 residents, or one per 2,700 in the sixth election district. Restricts licensed establishments within specified distances of schools accredited by the State Board of Education. Authorizes Class B-BLX luxury restaurant on-sale licenses for establishments meeting capital investment and seating requirements. Establishes a $2,400 annual Class B-BLX license fee and restricts individuals to interests in six licenses.",
+    "start_year": 2027,
+    "end_year": null,
+    "funding": null,
+    "responsible_party": "Board of License Commissioners for Dorchester County; State Board of Education",
+    "stakeholders": "Alcoholic beverages license applicants and holders, luxury restaurant operators, and accredited schools in Dorchester County",
+    "fiscal_impact_summary": null,
+    "agency_relevance": [
+      {
+        "agency_name": "Comptroller of Maryland",
+        "is_relevant": true,
+        "relevance_explanation": "The bill amends provisions in the Alcoholic Beverages and Cannabis Article governing local alcoholic beverage licenses and quotas. As noted in its summary, the Comptroller regulates the alcohol industry in Maryland.",
+        "relevance_rating": 2
+      },
+      {
+        "agency_name": "Department of Education",
+        "is_relevant": true,
+        "relevance_explanation": "The bill explicitly references schools accredited by the State Board of Education when establishing distance restrictions (500 to 1,000 feet) for licensed alcoholic beverage establishments.",
+        "relevance_rating": 1
+      }
+    ]
+  },
+  {
+    "BillNumber": "SB2003",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "",
+    "SponsorPrimary": "Senator Augustine",
+    "Sponsors": [
+      {
+        "Name": "Senator Augustine"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 4",
+    "Status": "In the Senate - First Reading Budget and Taxation",
+    "CommitteePrimaryOrigin": "Budget and Taxation",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-12-11",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
     "HearingDateTimeSecondaryHouseOfOrigin": null,
     "ReportDateHouseOfOrigin": null,
     "ReportActionHouseOfOrigin": "",
@@ -206,29 +434,29 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-10T22:45:11.113",
-    "first_seen": "2026-12-10T05:06:51.519790",
-    "last_updated": "2026-12-11T05:06:25.991366",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987",
+    "first_seen": "2026-12-16T05:04:24.230398",
+    "last_updated": "2026-12-16T05:04:24.776600",
     "has_fiscal_note": false,
-    "bill_summary": "Establishes alcoholic beverage license quotas, distance requirements from accredited schools, and Class B-BLX license standards. Limits off-sale licenses to one per 1,350 residents generally and one per 2,700 in the sixth district. Authorizes the Board to hold relinquished or revoked licenses in abeyance for up to one year. Prohibits on-sale premises within 500 feet and off-sale premises within 1,000 feet of accredited schools. Authorizes Class B-BLX luxury restaurant licenses for venues with 150 seats and a $550,000 minimum capital investment. Caps ownership interests at six Class B-BLX licenses and sets the annual license fee at $2,400.",
+    "bill_summary": "Requires local jurisdictions to allow residential density bonuses for qualified projects owned or controlled by nonprofit organizations. Defines a qualified project as new construction or substantial renovation deed-restricted with at least 25% affordable dwelling units for at least 40 years. Authorizes middle housing in single-family residential zones and grants a 30% density bonus in multifamily and mixed-use zones. Prohibits local jurisdictions from imposing unreasonable requirements regarding height, bulk, setback, or parking on qualified projects. Limits the number of required local public hearings before governing bodies, planning commissions, historic commissions, and boards of appeals. Prohibits these density increases on designated agricultural land and conservation property.",
     "start_year": 2027,
     "end_year": null,
     "funding": null,
-    "responsible_party": "Board of License Commissioners for Prince George's County",
-    "stakeholders": "Alcoholic beverage license holders, luxury restaurant operators, and accredited schools in Prince George's County",
+    "responsible_party": "Local jurisdictions; local governing bodies; local planning commissions; local boards of appeals",
+    "stakeholders": "Nonprofit housing developers, local governments and zoning authorities, residential property developers, and residents seeking affordable housing",
     "fiscal_impact_summary": null,
     "agency_relevance": [
       {
-        "agency_name": "Comptroller of Maryland",
+        "agency_name": "Department of Housing and Community",
         "is_relevant": true,
-        "relevance_explanation": "The Comptroller of Maryland is responsible for state-level regulation and oversight of the alcoholic beverage industry, making state-level updates to alcoholic beverage licensing laws relevant to its regulatory scope.",
-        "relevance_rating": 2
+        "relevance_explanation": "The bill establishes zoning and density standards for residential developments that dedicate at least 25% of units as affordable housing for at least 40 years, directly intersecting with the department's mission to expand affordable housing opportunities throughout Maryland.",
+        "relevance_rating": 4
       },
       {
-        "agency_name": "Department of Education",
+        "agency_name": "Department of Planning",
         "is_relevant": true,
-        "relevance_explanation": "The bill references schools accredited by the State Board of Education for establishing geographic buffer zones and distance restrictions for alcoholic beverages licensed establishments.",
-        "relevance_rating": 1
+        "relevance_explanation": "The bill directly modifies the Land Use Article by restricting local zoning limitations, setting density requirements, and limiting local hearing procedures (including planning commissions and historic preservation commissions) for qualified affordable housing projects.",
+        "relevance_rating": 4
       }
     ]
   }

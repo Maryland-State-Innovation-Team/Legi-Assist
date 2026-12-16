@@ -11,13 +11,117 @@
     ],
     "Synopsis": "",
     "Title": "ITO Testing for 2027 Legislative Session Bill 1",
-    "Status": "In the House - Hearing 12/10 at 10:00 a.m.",
+    "Status": "In the House - Favorable with Amendments Report by Government, Labor, and Elections",
     "CommitteePrimaryOrigin": "Government, Labor, and Elections",
     "CommitteeSecondaryOrigin": "",
     "CommitteePrimaryOpposite": "",
     "CommitteeSecondaryOpposite": "",
     "FirstReadingDateHouseOfOrigin": "2027-01-13",
     "HearingDateTimePrimaryHouseOfOrigin": "2027-12-10T10:00:00",
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": "2027-12-15",
+    "ReportActionHouseOfOrigin": "Favorable with Amendments",
+    "SecondReadingDateHouseOfOrigin": null,
+    "SecondReadingActionHouseOfOrigin": "",
+    "ThirdReadingDateHouseOfOrigin": null,
+    "ThirdReadingActionHouseOfOrigin": "",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "c1",
+        "Name": "Corporations and Associations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Pre-Filed",
+    "BillVersion": "F",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987"
+  },
+  {
+    "BillNumber": "HB2001",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "",
+    "SponsorPrimary": "Delegate Allen",
+    "Sponsors": [
+      {
+        "Name": "Delegate Allen"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 7",
+    "Status": "In the House - Third Reading Passed (120-2)",
+    "CommitteePrimaryOrigin": "Health",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-12-09",
+    "HearingDateTimePrimaryHouseOfOrigin": "2027-12-09T13:00:00",
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": "2027-12-15",
+    "ReportActionHouseOfOrigin": "Favorable",
+    "SecondReadingDateHouseOfOrigin": "2027-12-15",
+    "SecondReadingActionHouseOfOrigin": "Passed",
+    "ThirdReadingDateHouseOfOrigin": "2027-12-15",
+    "ThirdReadingActionHouseOfOrigin": "Passed",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "d5",
+        "Name": "Human Relations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Regular",
+    "BillVersion": "T",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987"
+  },
+  {
+    "BillNumber": "HB2002",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "SB2002",
+    "SponsorPrimary": "Delegate Allen",
+    "Sponsors": [
+      {
+        "Name": "Delegate Allen"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 8",
+    "Status": "In the House - First Reading Judiciary",
+    "CommitteePrimaryOrigin": "Judiciary",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-01-13",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
     "HearingDateTimeSecondaryHouseOfOrigin": null,
     "ReportDateHouseOfOrigin": null,
     "ReportActionHouseOfOrigin": "",
@@ -49,27 +153,27 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-10T22:45:11.113"
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987"
   },
   {
-    "BillNumber": "HB2001",
+    "BillNumber": "HB2003",
     "ChapterNumber": "",
     "CrossfileBillNumber": "",
-    "SponsorPrimary": "Delegate Allen",
+    "SponsorPrimary": "Delegate Amprey",
     "Sponsors": [
       {
-        "Name": "Delegate Allen"
+        "Name": "Delegate Amprey"
       }
     ],
     "Synopsis": "",
-    "Title": "ITO Testing for 2027 Legislative Session Bill 7",
-    "Status": "In the House - Hearing 12/09 at 1:00 p.m.",
-    "CommitteePrimaryOrigin": "Health",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 9",
+    "Status": "In the House - First Reading Environment and Transportation",
+    "CommitteePrimaryOrigin": "Environment and Transportation",
     "CommitteeSecondaryOrigin": "",
     "CommitteePrimaryOpposite": "",
     "CommitteeSecondaryOpposite": "",
-    "FirstReadingDateHouseOfOrigin": "2027-12-09",
-    "HearingDateTimePrimaryHouseOfOrigin": "2027-12-09T13:00:00",
+    "FirstReadingDateHouseOfOrigin": "2027-12-11",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
     "HearingDateTimeSecondaryHouseOfOrigin": null,
     "ReportDateHouseOfOrigin": null,
     "ReportActionHouseOfOrigin": "",
@@ -92,8 +196,8 @@
     "ConstitutionalAmendment": false,
     "BroadSubjects": [
       {
-        "Code": "d5",
-        "Name": "Human Relations"
+        "Code": "c9",
+        "Name": "Housing and Community Development"
       }
     ],
     "NarrowSubjects": null,
@@ -101,7 +205,7 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-10T22:45:11.113"
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987"
   },
   {
     "BillNumber": "SB2001",
@@ -115,13 +219,65 @@
     ],
     "Synopsis": "",
     "Title": "ITO Testing for 2027 Legislative Session Bill 2",
-    "Status": "In the Senate - Hearing 12/10 at 10:00 a.m.",
+    "Status": "In the Senate - Third Reading Passed (30-1)",
     "CommitteePrimaryOrigin": "Judicial Proceedings",
     "CommitteeSecondaryOrigin": "",
     "CommitteePrimaryOpposite": "",
     "CommitteeSecondaryOpposite": "",
     "FirstReadingDateHouseOfOrigin": "2027-12-09",
     "HearingDateTimePrimaryHouseOfOrigin": "2027-12-10T10:00:00",
+    "HearingDateTimeSecondaryHouseOfOrigin": null,
+    "ReportDateHouseOfOrigin": "2027-12-15",
+    "ReportActionHouseOfOrigin": "Favorable",
+    "SecondReadingDateHouseOfOrigin": "2027-12-15",
+    "SecondReadingActionHouseOfOrigin": "Passed",
+    "ThirdReadingDateHouseOfOrigin": "2027-12-15",
+    "ThirdReadingActionHouseOfOrigin": "Passed",
+    "FirstReadingDateOppositeHouse": null,
+    "HearingDateTimePrimaryOppositeHouse": null,
+    "HearingDateTimeSecondaryOppositeHouse": null,
+    "ReportDateOppositeHouse": null,
+    "ReportActionOppositeHouse": "",
+    "SecondReadingDateOppositeHouse": null,
+    "SecondReadingActionOppositeHouse": "",
+    "ThirdReadingDateOppositeHouse": null,
+    "ThirdReadingActionOppositeHouse": "",
+    "InteractionBetweenChambers": "",
+    "PassedByMGA": false,
+    "EmergencyBill": false,
+    "ConstitutionalAmendment": false,
+    "BroadSubjects": [
+      {
+        "Code": "c1",
+        "Name": "Corporations and Associations"
+      }
+    ],
+    "NarrowSubjects": null,
+    "BillType": "Regular",
+    "BillVersion": "T",
+    "Statutes": null,
+    "YearAndSession": "2027 Regular Session",
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987"
+  },
+  {
+    "BillNumber": "SB2003",
+    "ChapterNumber": "",
+    "CrossfileBillNumber": "",
+    "SponsorPrimary": "Senator Augustine",
+    "Sponsors": [
+      {
+        "Name": "Senator Augustine"
+      }
+    ],
+    "Synopsis": "",
+    "Title": "ITO Testing for 2027 Legislative Session Bill 4",
+    "Status": "In the Senate - First Reading Budget and Taxation",
+    "CommitteePrimaryOrigin": "Budget and Taxation",
+    "CommitteeSecondaryOrigin": "",
+    "CommitteePrimaryOpposite": "",
+    "CommitteeSecondaryOpposite": "",
+    "FirstReadingDateHouseOfOrigin": "2027-12-11",
+    "HearingDateTimePrimaryHouseOfOrigin": null,
     "HearingDateTimeSecondaryHouseOfOrigin": null,
     "ReportDateHouseOfOrigin": null,
     "ReportActionHouseOfOrigin": "",
@@ -153,6 +309,6 @@
     "BillVersion": "F",
     "Statutes": null,
     "YearAndSession": "2027 Regular Session",
-    "StatusCurrentAsOf": "2026-12-10T22:45:11.113"
+    "StatusCurrentAsOf": "2026-12-15T22:40:07.987"
   }
 ]

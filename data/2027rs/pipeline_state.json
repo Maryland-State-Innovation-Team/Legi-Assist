@@ -1,8 +1,8 @@
 {
   "HB2000": {
     "first_seen": "2026-12-09T05:05:58.720754",
-    "last_updated": "2026-12-11T05:06:25.663655",
-    "last_seen": "2026-12-11T05:06:25.663655",
+    "last_updated": "2026-12-16T05:04:21.811581",
+    "last_seen": "2026-12-16T05:04:21.811581",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
@@ -24,13 +24,13 @@
     "amended_status": "original",
     "amend_input_hash": null,
     "qa_input_hash": "0cd7b39c42140784c6919a7b1cc457a2048f4966a8a2659c7cbfdc91c2fe0723",
-    "last_updated_local": "2026-12-11T05:06:47.900838",
-    "bill_hash": "ed0b637bd492ef7ce6e9e750a74edd96"
+    "last_updated_local": "2026-12-16T05:04:24.878272",
+    "bill_hash": "12105c7158155c9149cae200ef90b5e6"
   },
   "HB2001": {
     "first_seen": "2026-12-10T05:06:51.354335",
-    "last_updated": "2026-12-11T05:06:25.828880",
-    "last_seen": "2026-12-11T05:06:25.828880",
+    "last_updated": "2026-12-16T05:04:22.357789",
+    "last_seen": "2026-12-16T05:04:22.357789",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
@@ -40,91 +40,215 @@
       "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2001.pdf"
     },
     "qa_results": {
-      "bill_summary": "Restricts the disclosure of confidential records by public agencies without written consent or when prohibited by federal law. Prohibits disclosing the identity of an abuse reporter or individuals whose safety would be endangered. Authorizes designated adults, courts, or custodian agencies to consent when a person in interest is not reasonably available. Permits public agencies to share specific service data with the Children's Cabinet without consent for planning and evaluation. Prohibits the Children's Cabinet from redisclosing information in any form that reveals a service recipient's identity.",
+      "bill_summary": "Restricts the disclosure of confidential public agency records and child protective services records. Prohibits disclosure when barred by federal law or when required written consent is absent. Establishes who may consent to record releases when a person in interest is not reasonably available. Authorizes public agencies to disclose specified child service information to the Children's Cabinet without consent for planning and budgeting. Prohibits the Children's Cabinet from redisclosing information in any form that reveals a recipient's identity.",
       "start_year": 2027,
       "end_year": null,
       "funding": null,
       "responsible_party": "Department of Human Services; Children's Cabinet; Maryland Department of Health; Department of Juvenile Services",
-      "stakeholders": "Minors receiving public services, persons in interest, reporters of abuse or neglect, and State and local public agencies",
+      "stakeholders": "Children receiving state or local agency services, persons in interest, reporters of child abuse or neglect, and public agency personnel",
       "fiscal_impact_summary": null,
       "agency_relevance": [
         {
           "agency_name": "Department of Human Services",
           "is_relevant": true,
-          "relevance_explanation": "The bill amends the Human Services Article regarding child protective services records and confidentiality, specifically authorizing local departments of social services under DHS to consent to the release of records for minors in their care and custody.",
+          "relevance_explanation": "House Bill 2001 amends the Human Services Article regarding the disclosure and confidentiality of child protective services records and records held by local departments of social services, which operate under the Department of Human Services.",
           "relevance_rating": 5
-        },
-        {
-          "agency_name": "Department of Juvenile Services",
-          "is_relevant": true,
-          "relevance_explanation": "The bill explicitly authorizes the Department of Juvenile Services to consent in writing to the release of information or records regarding a minor who is in its care and custody.",
-          "relevance_rating": 4
         },
         {
           "agency_name": "Department of Health",
           "is_relevant": true,
-          "relevance_explanation": "The bill explicitly authorizes the Maryland Department of Health to consent in writing to the release of records and confidential information regarding a minor in its care and custody.",
-          "relevance_rating": 4
+          "relevance_explanation": "The bill explicitly authorizes the Maryland Department of Health, when it has care and custody of a minor, to consent in writing to the release of certain confidential records when a person in interest is not reasonably available.",
+          "relevance_rating": 3
+        },
+        {
+          "agency_name": "Department of Juvenile Services",
+          "is_relevant": true,
+          "relevance_explanation": "The bill explicitly designates the Department of Juvenile Services, when having care and custody of a minor, as an entity authorized to provide written consent for the disclosure of records when a person in interest is not reasonably available.",
+          "relevance_rating": 3
         },
         {
           "agency_name": "Governor's Office for Children",
           "is_relevant": true,
-          "relevance_explanation": "The bill contains provisions governing the disclosure of child services data to the Children's Cabinet and restricts the use of such information to planning, budgeting, evaluation, and analysis, which directly implicates the Governor's Office for Children.",
-          "relevance_rating": 4
+          "relevance_explanation": "The bill addresses disclosures made directly to the Children's Cabinet and sets conditions under which the Children's Cabinet may collect and use service data for planning, budgeting, and evaluation without disclosing recipient identities; the Governor's Office for Children coordinates the Children's Cabinet.",
+          "relevance_rating": 3
         },
         {
           "agency_name": "Administrative Office of the Courts",
           "is_relevant": true,
-          "relevance_explanation": "The bill authorizes courts with jurisdiction over parent-child relationships to consent in writing to the release of records regarding a minor when the person in interest is unavailable.",
+          "relevance_explanation": "The bill specifies that a court with jurisdiction over an action affecting the parent-child relationship of a minor may consent in writing to the release of information or records when the person in interest is not reasonably available.",
           "relevance_rating": 2
         }
       ]
     },
     "amended_status": "original",
     "amend_input_hash": null,
-    "qa_input_hash": "096b992fd420da0ddb44caac1f7439c35fed08651ce100410ce9163a517900a6",
-    "last_updated_local": "2026-12-11T05:06:45.965156",
-    "bill_hash": "3c2aa4569999e35ea5b4118d9cc20eab"
+    "qa_input_hash": "94ea896331dcbe5f2cb8337afbfec518561ee98a0cdacd962c3da64ce0e6e7fd",
+    "last_updated_local": "2026-12-16T05:04:41.679515",
+    "bill_hash": "857b894afc6d3077d18cb59f1e5d1b1e"
   },
   "SB2001": {
     "first_seen": "2026-12-10T05:06:51.519790",
-    "last_updated": "2026-12-11T05:06:25.991366",
-    "last_seen": "2026-12-11T05:06:25.991366",
+    "last_updated": "2026-12-16T05:04:24.229070",
+    "last_seen": "2026-12-16T05:04:24.229070",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
     "needs_qa": false,
     "files": {
       "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/SB2001.pdf",
-      "amendments": []
+      "amendments": [],
+      "fiscal_note": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/SB2001_fn.pdf"
     },
     "qa_results": {
-      "bill_summary": "Establishes alcoholic beverage license quotas, distance requirements from accredited schools, and Class B-BLX license standards. Limits off-sale licenses to one per 1,350 residents generally and one per 2,700 in the sixth district. Authorizes the Board to hold relinquished or revoked licenses in abeyance for up to one year. Prohibits on-sale premises within 500 feet and off-sale premises within 1,000 feet of accredited schools. Authorizes Class B-BLX luxury restaurant licenses for venues with 150 seats and a $550,000 minimum capital investment. Caps ownership interests at six Class B-BLX licenses and sets the annual license fee at $2,400.",
+      "bill_summary": "Regulates alcoholic beverages license quotas, distance restrictions, and luxury restaurant licenses in Dorchester County. Limits off-sale licenses to one per 1,350 residents, or one per 2,700 in the sixth election district. Restricts licensed establishments within specified distances of schools accredited by the State Board of Education. Authorizes Class B-BLX luxury restaurant on-sale licenses for establishments meeting capital investment and seating requirements. Establishes a $2,400 annual Class B-BLX license fee and restricts individuals to interests in six licenses.",
       "start_year": 2027,
       "end_year": null,
       "funding": null,
-      "responsible_party": "Board of License Commissioners for Prince George's County",
-      "stakeholders": "Alcoholic beverage license holders, luxury restaurant operators, and accredited schools in Prince George's County",
+      "responsible_party": "Board of License Commissioners for Dorchester County; State Board of Education",
+      "stakeholders": "Alcoholic beverages license applicants and holders, luxury restaurant operators, and accredited schools in Dorchester County",
       "fiscal_impact_summary": null,
       "agency_relevance": [
         {
           "agency_name": "Comptroller of Maryland",
           "is_relevant": true,
-          "relevance_explanation": "The Comptroller of Maryland is responsible for state-level regulation and oversight of the alcoholic beverage industry, making state-level updates to alcoholic beverage licensing laws relevant to its regulatory scope.",
+          "relevance_explanation": "The bill amends provisions in the Alcoholic Beverages and Cannabis Article governing local alcoholic beverage licenses and quotas. As noted in its summary, the Comptroller regulates the alcohol industry in Maryland.",
           "relevance_rating": 2
         },
         {
           "agency_name": "Department of Education",
           "is_relevant": true,
-          "relevance_explanation": "The bill references schools accredited by the State Board of Education for establishing geographic buffer zones and distance restrictions for alcoholic beverages licensed establishments.",
+          "relevance_explanation": "The bill explicitly references schools accredited by the State Board of Education when establishing distance restrictions (500 to 1,000 feet) for licensed alcoholic beverage establishments.",
           "relevance_rating": 1
         }
       ]
     },
     "amended_status": "original",
     "amend_input_hash": null,
-    "qa_input_hash": "d4aa13e43617e7fdc56416ae76ef65fc3040ab77e60e4e1f6839ca905295d825",
-    "last_updated_local": "2026-12-11T05:06:56.538014",
-    "bill_hash": "0fda2abeab6bf129781773f2e1eaac2e"
+    "qa_input_hash": "b870c7307973438fead54e3108e27d624cfa5124c419b62a3d2b1ef862edbdc7",
+    "last_updated_local": "2026-12-16T05:04:54.974270",
+    "bill_hash": "c2088b57b3843c23360bad43b9d0a5a4"
+  },
+  "HB2002": {
+    "first_seen": "2026-12-16T05:04:22.359011",
+    "last_updated": "2026-12-16T05:04:22.869473",
+    "last_seen": "2026-12-16T05:04:22.869473",
+    "needs_download": false,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {
+      "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2002.pdf",
+      "amendments": []
+    },
+    "qa_results": {
+      "bill_summary": "Authorizes insurers, members of insurance holding company systems, and other persons to file disclaimers of affiliation with the Maryland Insurance Commissioner. Relieves disclaiming parties from registration and reporting duties if the Commissioner does not disallow the filing within 30 days. Establishes that failing to timely file required registration statements, summaries, or enterprise risk reports constitutes a statutory violation. Subjects noncompliant insurers to tiered daily financial penalties of up to $5,000 per day. Authorizes the Commissioner to disapprove dividends and order insurer supervision for certain enterprise risk reporting violations.",
+      "start_year": 2027,
+      "end_year": null,
+      "funding": null,
+      "responsible_party": "Maryland Insurance Commissioner",
+      "stakeholders": "authorized insurers, members of insurance holding company systems, and affiliated persons",
+      "fiscal_impact_summary": null,
+      "agency_relevance": [
+        {
+          "agency_name": "Maryland Insurance Administration",
+          "is_relevant": true,
+          "relevance_explanation": "House Bill 2002 directly amends the Insurance Article regarding insurance holding company systems, disclaimers of affiliation, reporting requirements, penalties, and supervisory actions under the authority of the Insurance Commissioner.",
+          "relevance_rating": 5
+        },
+        {
+          "agency_name": "Office of Administrative Hearings",
+          "is_relevant": true,
+          "relevance_explanation": "The bill provides that a disclaiming party may request an administrative hearing upon disallowance of an affiliation disclaimer, which may be referred to or adjudicated by the Office of Administrative Hearings.",
+          "relevance_rating": 2
+        }
+      ]
+    },
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": "484d03e39e2437c74a15a4db372d2c4c29953d86e85cc50398fe52040b207662",
+    "last_updated_local": "2026-12-16T05:04:48.040395",
+    "bill_hash": "5a709fc1d5c31651e24252cc7b603df5"
+  },
+  "HB2003": {
+    "first_seen": "2026-12-16T05:04:22.870749",
+    "last_updated": "2026-12-16T05:04:23.419468",
+    "last_seen": "2026-12-16T05:04:23.419468",
+    "needs_download": false,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {
+      "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2003.pdf",
+      "amendments": []
+    },
+    "qa_results": {
+      "bill_summary": "Establishes procedures for pre-existing housing authorities to adopt, amend, or restate articles of organization. Authorizes the Housing Commission of Talbot County and the St. Michaels Housing Authority to unite by consolidation or merger. Requires municipal legislative body approval and the filing of articles with the Secretary of State. Prohibits a political subdivision from altering commissioner term lengths or counts in initial articles. Sets commissioner counts and requires appointments by the chief elected official.",
+      "start_year": 2027,
+      "end_year": null,
+      "funding": null,
+      "responsible_party": "Secretary of State",
+      "stakeholders": "pre-existing housing authorities, the Housing Commission of Talbot County, the St. Michaels Housing Authority, and local governing bodies in the Town of Easton and Town of St. Michaels",
+      "fiscal_impact_summary": null,
+      "agency_relevance": [
+        {
+          "agency_name": "Secretary of State",
+          "is_relevant": true,
+          "relevance_explanation": "The bill mandates the Secretary of State to receive filings of articles of organization, amendments, and restatements for housing authorities, review them for statutory compliance, endorse them as approved, and issue certificates of approval.",
+          "relevance_rating": 5
+        },
+        {
+          "agency_name": "Department of Housing and Community",
+          "is_relevant": true,
+          "relevance_explanation": "The bill amends the Housing and Community Development Article concerning the governance, structure, consolidation, and organization of local housing authorities, which falls within DHCD's broader subject-matter oversight.",
+          "relevance_rating": 2
+        }
+      ]
+    },
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": "cb82fb9fdae355b3a305c60ccf3de229fe46c3011a5a72e9b086aae7dbd76b1f",
+    "last_updated_local": "2026-12-16T05:04:43.939183",
+    "bill_hash": "885525bb74ef9a36443f93dd936e60a7"
+  },
+  "SB2003": {
+    "first_seen": "2026-12-16T05:04:24.230398",
+    "last_updated": "2026-12-16T05:04:24.776600",
+    "last_seen": "2026-12-16T05:04:24.776600",
+    "needs_download": false,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {
+      "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/SB2003.pdf",
+      "amendments": []
+    },
+    "qa_results": {
+      "bill_summary": "Requires local jurisdictions to allow residential density bonuses for qualified projects owned or controlled by nonprofit organizations. Defines a qualified project as new construction or substantial renovation deed-restricted with at least 25% affordable dwelling units for at least 40 years. Authorizes middle housing in single-family residential zones and grants a 30% density bonus in multifamily and mixed-use zones. Prohibits local jurisdictions from imposing unreasonable requirements regarding height, bulk, setback, or parking on qualified projects. Limits the number of required local public hearings before governing bodies, planning commissions, historic commissions, and boards of appeals. Prohibits these density increases on designated agricultural land and conservation property.",
+      "start_year": 2027,
+      "end_year": null,
+      "funding": null,
+      "responsible_party": "Local jurisdictions; local governing bodies; local planning commissions; local boards of appeals",
+      "stakeholders": "Nonprofit housing developers, local governments and zoning authorities, residential property developers, and residents seeking affordable housing",
+      "fiscal_impact_summary": null,
+      "agency_relevance": [
+        {
+          "agency_name": "Department of Housing and Community",
+          "is_relevant": true,
+          "relevance_explanation": "The bill establishes zoning and density standards for residential developments that dedicate at least 25% of units as affordable housing for at least 40 years, directly intersecting with the department's mission to expand affordable housing opportunities throughout Maryland.",
+          "relevance_rating": 4
+        },
+        {
+          "agency_name": "Department of Planning",
+          "is_relevant": true,
+          "relevance_explanation": "The bill directly modifies the Land Use Article by restricting local zoning limitations, setting density requirements, and limiting local hearing procedures (including planning commissions and historic preservation commissions) for qualified affordable housing projects.",
+          "relevance_rating": 4
+        }
+      ]
+    },
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": "4036ec70eb9c23d1c544839dbf206b2145d47501f0f769ece08010c3343ced30",
+    "last_updated_local": "2026-12-16T05:04:55.452398",
+    "bill_hash": "5c80051c27aca12aeaff5208b0e6a704"
   }
 }
