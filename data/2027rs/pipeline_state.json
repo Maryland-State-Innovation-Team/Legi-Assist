@@ -29,8 +29,8 @@
   },
   "HB2001": {
     "first_seen": "2026-12-10T05:06:51.354335",
-    "last_updated": "2026-12-16T05:04:22.357789",
-    "last_seen": "2026-12-16T05:04:22.357789",
+    "last_updated": "2026-12-17T05:04:35.071795",
+    "last_seen": "2026-12-17T05:04:35.071795",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
@@ -83,13 +83,13 @@
     "amended_status": "original",
     "amend_input_hash": null,
     "qa_input_hash": "94ea896331dcbe5f2cb8337afbfec518561ee98a0cdacd962c3da64ce0e6e7fd",
-    "last_updated_local": "2026-12-16T05:04:41.679515",
-    "bill_hash": "857b894afc6d3077d18cb59f1e5d1b1e"
+    "last_updated_local": "2026-12-17T05:04:35.632406",
+    "bill_hash": "dbb071263f4b0b09463d0df3e7d3a892"
   },
   "SB2001": {
     "first_seen": "2026-12-10T05:06:51.519790",
-    "last_updated": "2026-12-16T05:04:24.229070",
-    "last_seen": "2026-12-16T05:04:24.229070",
+    "last_updated": "2026-12-17T05:04:35.579411",
+    "last_seen": "2026-12-17T05:04:35.579411",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
@@ -125,8 +125,8 @@
     "amended_status": "original",
     "amend_input_hash": null,
     "qa_input_hash": "b870c7307973438fead54e3108e27d624cfa5124c419b62a3d2b1ef862edbdc7",
-    "last_updated_local": "2026-12-16T05:04:54.974270",
-    "bill_hash": "c2088b57b3843c23360bad43b9d0a5a4"
+    "last_updated_local": "2026-12-17T05:04:35.655656",
+    "bill_hash": "bab61c667a1842214e0e8f67138de6e9"
   },
   "HB2002": {
     "first_seen": "2026-12-16T05:04:22.359011",
@@ -250,5 +250,33 @@
     "qa_input_hash": "4036ec70eb9c23d1c544839dbf206b2145d47501f0f769ece08010c3343ced30",
     "last_updated_local": "2026-12-16T05:04:55.452398",
     "bill_hash": "5c80051c27aca12aeaff5208b0e6a704"
+  },
+  "HB2004": {
+    "first_seen": "2026-12-17T05:04:35.072727",
+    "last_updated": "2026-12-17T05:04:35.335866",
+    "last_seen": "2026-12-17T05:04:35.335866",
+    "needs_download": false,
+    "needs_convert": false,
+    "needs_amend": false,
+    "needs_qa": false,
+    "files": {
+      "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2004.pdf",
+      "amendments": []
+    },
+    "qa_results": {
+      "bill_summary": "Reenacts provisions of real property law governing deeds, warranties, covenants, and mortgage assignments. Specifies the legal effect of grant language transferring a grantor's entire estate in land. Establishes the rights conveyed through a valid assignment of a mortgage. Clarifies the legal effect of general and special warranty covenants in deeds. Confirms covenants regarding lawful seizure of granted land at execution. Takes effect October 1, 2027.",
+      "start_year": 2027,
+      "end_year": null,
+      "funding": null,
+      "responsible_party": "Maryland Judiciary",
+      "stakeholders": "Grantors, grantees, mortgage assignors, mortgage assignees, and real property owners in Maryland",
+      "fiscal_impact_summary": null,
+      "agency_relevance": []
+    },
+    "amended_status": "original",
+    "amend_input_hash": null,
+    "qa_input_hash": "0bb81cdadf9a5502b44d6d31c403569c4d8c88e0c73fff1ff131a2089a3832fa",
+    "last_updated_local": "2026-12-17T05:04:56.253442",
+    "bill_hash": "d92cee22ce9208e112eb86e315490757"
   }
 }
