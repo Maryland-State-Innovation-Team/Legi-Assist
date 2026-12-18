@@ -1,132 +1,132 @@
 {
   "HB2000": {
     "first_seen": "2026-12-09T05:05:58.720754",
-    "last_updated": "2026-12-16T05:04:21.811581",
-    "last_seen": "2026-12-16T05:04:21.811581",
+    "last_updated": "2026-12-18T05:04:34.296097",
+    "last_seen": "2026-12-18T05:04:34.296097",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
     "needs_qa": false,
     "files": {
-      "amendments": [],
+      "amendments": [
+        "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2000_amd893025_1.pdf"
+      ],
       "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2000.pdf"
     },
     "qa_results": {
-      "bill_summary": "Codifies statutory requirements governing close corporations and religious corporations. Requires a close corporation to maintain at least one director until an election to have no board takes effect. Specifies the effective timing and directorship cessation for an election to eliminate a board of directors. Requires church trustees to file articles of incorporation with the Department of Assessments and Taxation. Mandates the immediate conveyance of church assets held in trust to a newly formed religious corporation. Authorizes religious corporation trustees to manage, purchase, lease, mortgage, and convey corporate assets.",
+      "bill_summary": "Regulates governance structures and filing requirements for close corporations and religious corporations. Requires a close corporation to maintain at least one director until an election to have no board takes effect. Specifies the effective timing for an election to eliminate a close corporation's board of directors. Requires church trustees to file articles of incorporation containing specified church details with the Department. Mandates the immediate conveyance of church trust assets to a newly formed religious corporation. Outlines trustee powers regarding asset transactions, corporate seals, and internal governance rules.",
       "start_year": 2027,
       "end_year": null,
       "funding": null,
       "responsible_party": "State Department of Assessments and Taxation",
-      "stakeholders": "close corporations, close corporation directors, church trustees, and religious corporations",
+      "stakeholders": "Close corporations, church trustees, and religious corporations in Maryland",
       "fiscal_impact_summary": null,
       "agency_relevance": []
     },
-    "amended_status": "original",
-    "amend_input_hash": null,
-    "qa_input_hash": "0cd7b39c42140784c6919a7b1cc457a2048f4966a8a2659c7cbfdc91c2fe0723",
-    "last_updated_local": "2026-12-16T05:04:24.878272",
-    "bill_hash": "12105c7158155c9149cae200ef90b5e6"
+    "amended_status": "amended",
+    "amend_input_hash": "09bba60d64a3dc398f9e18b38c9e85c4fa3887de1253c216c69a1730bbd5874d",
+    "qa_input_hash": "413dbf340e7d747344e961a79bfc01cf3d70e9298c8cc1a3ec14291b4112fcef",
+    "last_updated_local": "2026-12-18T05:05:09.414855",
+    "bill_hash": "5b508c537c74aad7a0020e5e97bc478f"
   },
   "HB2001": {
     "first_seen": "2026-12-10T05:06:51.354335",
-    "last_updated": "2026-12-17T05:04:35.071795",
-    "last_seen": "2026-12-17T05:04:35.071795",
+    "last_updated": "2026-12-18T05:04:34.647928",
+    "last_seen": "2026-12-18T05:04:34.647928",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
     "needs_qa": false,
     "files": {
-      "amendments": [],
+      "amendments": [
+        "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2001_amd173821_1.pdf"
+      ],
       "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/HB2001.pdf"
     },
     "qa_results": {
-      "bill_summary": "Restricts the disclosure of confidential public agency records and child protective services records. Prohibits disclosure when barred by federal law or when required written consent is absent. Establishes who may consent to record releases when a person in interest is not reasonably available. Authorizes public agencies to disclose specified child service information to the Children's Cabinet without consent for planning and budgeting. Prohibits the Children's Cabinet from redisclosing information in any form that reveals a recipient's identity.",
+      "bill_summary": "Regulates the disclosure and confidentiality of information and records held by public agencies. Prohibits disclosing records if federal law prohibits disclosure or required written consent is lacking. Protects the identities of abuse or neglect reporters and individuals whose safety could be endangered. Authorizes specified adults, courts, or agencies to give written consent when a person in interest is unavailable. Permits public agencies to disclose certain demographic and service data to the Children's Cabinet without consent. Restricts Children's Cabinet use of disclosed information strictly to planning, budgeting, evaluation, and analysis.",
       "start_year": 2027,
       "end_year": null,
       "funding": null,
       "responsible_party": "Department of Human Services; Children's Cabinet; Maryland Department of Health; Department of Juvenile Services",
-      "stakeholders": "Children receiving state or local agency services, persons in interest, reporters of child abuse or neglect, and public agency personnel",
+      "stakeholders": "Children receiving state and local agency services, persons in interest regarding minors, reporters of child abuse or neglect, and public agencies releasing or requesting records",
       "fiscal_impact_summary": null,
       "agency_relevance": [
         {
           "agency_name": "Department of Human Services",
           "is_relevant": true,
-          "relevance_explanation": "House Bill 2001 amends the Human Services Article regarding the disclosure and confidentiality of child protective services records and records held by local departments of social services, which operate under the Department of Human Services.",
+          "relevance_explanation": "The bill amends the Human Services Article concerning the confidentiality and disclosure of child protective services records and records held by local departments of social services, which are overseen by the Department of Human Services.",
           "relevance_rating": 5
         },
         {
           "agency_name": "Department of Health",
           "is_relevant": true,
-          "relevance_explanation": "The bill explicitly authorizes the Maryland Department of Health, when it has care and custody of a minor, to consent in writing to the release of certain confidential records when a person in interest is not reasonably available.",
+          "relevance_explanation": "The bill specifically designates the Maryland Department of Health as an authorized entity permitted to consent in writing to the release of information or records regarding a minor in its care and custody when the person in interest is not reasonably available.",
           "relevance_rating": 3
         },
         {
           "agency_name": "Department of Juvenile Services",
           "is_relevant": true,
-          "relevance_explanation": "The bill explicitly designates the Department of Juvenile Services, when having care and custody of a minor, as an entity authorized to provide written consent for the disclosure of records when a person in interest is not reasonably available.",
+          "relevance_explanation": "The bill explicitly authorizes the Department of Juvenile Services to provide written consent to the release of information or records concerning a minor under its care and custody when a person in interest cannot be reached or identified.",
           "relevance_rating": 3
         },
         {
           "agency_name": "Governor's Office for Children",
           "is_relevant": true,
-          "relevance_explanation": "The bill addresses disclosures made directly to the Children's Cabinet and sets conditions under which the Children's Cabinet may collect and use service data for planning, budgeting, and evaluation without disclosing recipient identities; the Governor's Office for Children coordinates the Children's Cabinet.",
+          "relevance_explanation": "The bill sets confidentiality and allowable data-use provisions governing child service records and demographic data collected by and disclosed to the Children's Cabinet, which is coordinated through the Governor's Office for Children.",
           "relevance_rating": 3
         },
         {
           "agency_name": "Administrative Office of the Courts",
           "is_relevant": true,
-          "relevance_explanation": "The bill specifies that a court with jurisdiction over an action affecting the parent-child relationship of a minor may consent in writing to the release of information or records when the person in interest is not reasonably available.",
+          "relevance_explanation": "The bill explicitly identifies a court with jurisdiction over a parent-child relationship involving the minor as an authorized entity that may consent in writing to the release of records when the person in interest is not reasonably available.",
           "relevance_rating": 2
         }
       ]
     },
-    "amended_status": "original",
-    "amend_input_hash": null,
-    "qa_input_hash": "94ea896331dcbe5f2cb8337afbfec518561ee98a0cdacd962c3da64ce0e6e7fd",
-    "last_updated_local": "2026-12-17T05:04:35.632406",
-    "bill_hash": "dbb071263f4b0b09463d0df3e7d3a892"
+    "amended_status": "amended",
+    "amend_input_hash": "a64b334e670aaf3b18f427bfc4070f49ee073c1c2945ef61a73d3345c487a2d3",
+    "qa_input_hash": "0f1edc8e64d18906a90f382398c6a799aeb1e2636be7247b47b5a6801a532039",
+    "last_updated_local": "2026-12-18T05:05:09.099063",
+    "bill_hash": "0ecfd757fced6ddf11b1737fe5e2c8d1"
   },
   "SB2001": {
     "first_seen": "2026-12-10T05:06:51.519790",
-    "last_updated": "2026-12-17T05:04:35.579411",
-    "last_seen": "2026-12-17T05:04:35.579411",
+    "last_updated": "2026-12-18T05:04:35.305150",
+    "last_seen": "2026-12-18T05:04:35.305150",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
     "needs_qa": false,
     "files": {
       "bill_pdf": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/SB2001.pdf",
-      "amendments": [],
+      "amendments": [
+        "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/SB2001_amd183929_1.pdf"
+      ],
       "fiscal_note": "/home/runner/work/Legi-Assist/Legi-Assist/data/2027rs/pdf/SB2001_fn.pdf"
     },
     "qa_results": {
-      "bill_summary": "Regulates alcoholic beverages license quotas, distance restrictions, and luxury restaurant licenses in Dorchester County. Limits off-sale licenses to one per 1,350 residents, or one per 2,700 in the sixth election district. Restricts licensed establishments within specified distances of schools accredited by the State Board of Education. Authorizes Class B-BLX luxury restaurant on-sale licenses for establishments meeting capital investment and seating requirements. Establishes a $2,400 annual Class B-BLX license fee and restricts individuals to interests in six licenses.",
+      "bill_summary": "Regulates alcoholic beverages licenses, quotas, and location restrictions for certain establishments. Prohibits the local licensing board from issuing more than one off-sale license per 1,350 residents in an election district. Restricts licenses within specified distances of accredited schools, subject to statutory exceptions. Establishes requirements and an annual fee of $2,400 for Class B-BLX luxury restaurant licenses. Limits a person from holding direct or indirect interests in more than six Class B-BLX licenses.",
       "start_year": 2027,
       "end_year": null,
       "funding": null,
-      "responsible_party": "Board of License Commissioners for Dorchester County; State Board of Education",
-      "stakeholders": "Alcoholic beverages license applicants and holders, luxury restaurant operators, and accredited schools in Dorchester County",
+      "responsible_party": "Board of License Commissioners",
+      "stakeholders": "Alcoholic beverages license holders, license applicants, luxury restaurant operators, and accredited schools",
       "fiscal_impact_summary": null,
       "agency_relevance": [
         {
           "agency_name": "Comptroller of Maryland",
           "is_relevant": true,
-          "relevance_explanation": "The bill amends provisions in the Alcoholic Beverages and Cannabis Article governing local alcoholic beverage licenses and quotas. As noted in its summary, the Comptroller regulates the alcohol industry in Maryland.",
-          "relevance_rating": 2
-        },
-        {
-          "agency_name": "Department of Education",
-          "is_relevant": true,
-          "relevance_explanation": "The bill explicitly references schools accredited by the State Board of Education when establishing distance restrictions (500 to 1,000 feet) for licensed alcoholic beverage establishments.",
+          "relevance_explanation": "The bill amends provisions within the Alcoholic Beverages and Cannabis Article governing local alcoholic beverage licenses. The Comptroller of Maryland is responsible for state-level regulation and taxation oversight of the alcoholic beverage industry.",
           "relevance_rating": 1
         }
       ]
     },
-    "amended_status": "original",
-    "amend_input_hash": null,
-    "qa_input_hash": "b870c7307973438fead54e3108e27d624cfa5124c419b62a3d2b1ef862edbdc7",
-    "last_updated_local": "2026-12-17T05:04:35.655656",
-    "bill_hash": "bab61c667a1842214e0e8f67138de6e9"
+    "amended_status": "amended",
+    "amend_input_hash": "00c0d6326700fc7c495f0b4cc39e2674938e463158b8afa442dd2074da08fb6c",
+    "qa_input_hash": "87476828f634597e276ae697558a2362910c4f39c9cea6deb1420a2bbf1c5447",
+    "last_updated_local": "2026-12-18T05:08:03.150657",
+    "bill_hash": "f601c425eaaf6b5afe06934fa617cf2f"
   },
   "HB2002": {
     "first_seen": "2026-12-16T05:04:22.359011",
@@ -253,8 +253,8 @@
   },
   "HB2004": {
     "first_seen": "2026-12-17T05:04:35.072727",
-    "last_updated": "2026-12-17T05:04:35.335866",
-    "last_seen": "2026-12-17T05:04:35.335866",
+    "last_updated": "2026-12-18T05:04:34.889959",
+    "last_seen": "2026-12-18T05:04:34.889959",
     "needs_download": false,
     "needs_convert": false,
     "needs_amend": false,
@@ -264,19 +264,19 @@
       "amendments": []
     },
     "qa_results": {
-      "bill_summary": "Reenacts provisions of real property law governing deeds, warranties, covenants, and mortgage assignments. Specifies the legal effect of grant language transferring a grantor's entire estate in land. Establishes the rights conveyed through a valid assignment of a mortgage. Clarifies the legal effect of general and special warranty covenants in deeds. Confirms covenants regarding lawful seizure of granted land at execution. Takes effect October 1, 2027.",
+      "bill_summary": "Reenacts statutory provisions governing deeds, covenants, and mortgage assignments for legislative testing purposes. Confirms that specific grant language conveys the grantor's entire estate unless expressly limited. Authorizes a person seized of an estate tail to grant and sell property as fee simple. Specifies that a valid mortgage assignment transfers all rights possessed by the assignor. Clarifies the legal effect of general warranty, special warranty, and seisin covenants in deeds.",
       "start_year": 2027,
       "end_year": null,
       "funding": null,
-      "responsible_party": "Maryland Judiciary",
-      "stakeholders": "Grantors, grantees, mortgage assignors, mortgage assignees, and real property owners in Maryland",
+      "responsible_party": "Maryland General Assembly",
+      "stakeholders": "Grantors, grantees, mortgage assignors and assignees, and parties to real property conveyances in Maryland",
       "fiscal_impact_summary": null,
       "agency_relevance": []
     },
     "amended_status": "original",
     "amend_input_hash": null,
-    "qa_input_hash": "0bb81cdadf9a5502b44d6d31c403569c4d8c88e0c73fff1ff131a2089a3832fa",
-    "last_updated_local": "2026-12-17T05:04:56.253442",
-    "bill_hash": "d92cee22ce9208e112eb86e315490757"
+    "qa_input_hash": "48f573f6da021194f1de2df7608b22227afc91fb952fe3d6388e95c86d6d9405",
+    "last_updated_local": "2026-12-18T05:04:49.679359",
+    "bill_hash": "e0e1e09ca86c97ae3f9957508d0510a4"
   }
 }
