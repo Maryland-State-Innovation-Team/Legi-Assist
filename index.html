@@ -544,7 +544,7 @@
                     </div>
 
                      <div class="display-flex flex-align-center gap-2">
-                         <div v-if="selectedYear === 2026 || selectedAgency" class="display-flex flex-align-center">
+                         <div v-if="selectedYear === CURRENT_SESSION || selectedAgency" class="display-flex flex-align-center">
                             <label for="sort-select" class="usa-label margin-0 margin-right-1 font-sans-sm text-base-dark text-bold text-no-wrap">Sort by</label>
                             <select 
                                 id="sort-select" 
@@ -552,8 +552,8 @@
                                 class="usa-select margin-0 width-auto font-sans-sm bg-white"
                                 style="height: 2.5rem; padding-top: 0.5rem; padding-bottom: 0.5rem;"
                             >
-                                <option v-if="selectedYear === 2026" value="date">Newest First</option>
-                                <option v-if="selectedYear === 2026" value="upcoming">Upcoming Action</option>
+                                <option v-if="selectedYear === CURRENT_SESSION" value="date">Newest First</option>
+                                <option v-if="selectedYear === CURRENT_SESSION" value="upcoming">Upcoming Action</option>
                                 <option v-if="selectedAgency" value="relevance">Highest Relevance</option>
                                 <option value="bill_number">Bill Number</option>
                             </select>
@@ -601,7 +601,7 @@
                                             </h3>
 
                                             <div class="display-flex flex-wrap flex-align-center gap-1 margin-top-2">
-                                                <span v-if="selectedYear === 2026 && getNextAction(bill)" class="inline-flex flex-align-center gap-1 bg-accent-warm-lighter text-base-darker padding-x-105 padding-y-05 radius-md font-sans-xs text-bold border border-accent-warm-light">
+                                                <span v-if="selectedYear === CURRENT_SESSION && getNextAction(bill)" class="inline-flex flex-align-center gap-1 bg-accent-warm-lighter text-base-darker padding-x-105 padding-y-05 radius-md font-sans-xs text-bold border border-accent-warm-light">
                                                     <i class="ph ph-calendar-blank text-md" aria-hidden="true"></i>
                                                     {{ getNextAction(bill).label }}: {{ formatDate(getNextAction(bill).date) }}
                                                     <span v-if="getNextAction(bill).isTime" class="text-normal margin-left-05">{{ formatTime(getNextAction(bill).date) }}</span>
@@ -666,17 +666,17 @@
                                 <label class="usa-checkbox__label" for="mobile-favorites-filter">Show Favorite Bills Only</label>
                             </div>
 
-                            <div v-if="selectedYear === 2026 || selectedAgency" class="margin-bottom-3">
+                            <div v-if="selectedYear === CURRENT_SESSION || selectedAgency" class="margin-bottom-3">
                                 <label class="usa-label margin-top-0 font-sans-sm" for="drawer-sort">Sort Order</label>
                                 <select v-model="sortBy" id="drawer-sort" class="usa-select width-full font-sans-sm">
-                                    <option v-if="selectedYear === 2026" value="date">Newest First</option>
-                                    <option v-if="selectedYear === 2026" value="upcoming">Upcoming Action</option>
+                                    <option v-if="selectedYear === CURRENT_SESSION" value="date">Newest First</option>
+                                    <option v-if="selectedYear === CURRENT_SESSION" value="upcoming">Upcoming Action</option>
                                     <option v-if="selectedAgency" value="relevance">Highest Relevance</option>
                                     <option value="bill_number">Bill Number</option>
                                 </select>
                             </div>
 
-                        <hr v-if="selectedYear === 2026 || selectedAgency" class="border-base-light margin-y-3">
+                        <hr v-if="selectedYear === CURRENT_SESSION || selectedAgency" class="border-base-light margin-y-3">
                             <div class="margin-bottom-3">
                                  <label class="usa-label margin-top-0 font-sans-sm" for="mobile-year-select">Session</label>
                                  <select v-model="selectedYear" id="mobile-year-select" @change="fetchData" class="usa-select width-full font-sans-sm">
@@ -1176,8 +1176,11 @@
                 const allBills = ref([]);
                 const loading = ref(true);
 
-                // Initialize year from URL if present, otherwise default to 2026
-                const initialYear = urlParams.get('year') ? parseInt(urlParams.get('year')) : 2026;
+                // Active legislative session: gets date/upcoming-action sorting; earlier years are archives
+                const CURRENT_SESSION = 2027;
+
+                // Initialize year from URL if present, otherwise default to the current session
+                const initialYear = urlParams.get('year') ? parseInt(urlParams.get('year')) : CURRENT_SESSION;
                 const selectedYear = ref(initialYear);
                 const searchQuery = ref("");
                 const agencySearch = ref("");
@@ -1328,10 +1331,10 @@
 
                 // Enforce sort rules when year changes
                 watch(selectedYear, (newYear) => {
-                    if (newYear === 2026) {
+                    if (newYear === CURRENT_SESSION) {
                         sortBy.value = 'date';
                     } else {
-                        // For years < 2026, default to relevance if agency is selected, else bill number
+                        // For past sessions, default to relevance if agency is selected, else bill number
                         sortBy.value = selectedAgency.value ? 'relevance' : 'bill_number';
                     }
                 });
@@ -1694,7 +1697,7 @@
                     }
                     
                     // Update sort preference based on year
-                    if (selectedYear.value < 2026) {
+                    if (selectedYear.value < CURRENT_SESSION) {
                         sortBy.value = 'relevance';
                     }
                     
@@ -1709,7 +1712,7 @@
                     
                     // If we are in an older year, we must revert to bill_number 
                     // because 'relevance' is no longer an option without an agency
-                    if (selectedYear.value < 2026) {
+                    if (selectedYear.value < CURRENT_SESSION) {
                         sortBy.value = 'bill_number';
                     } else {
                         sortBy.value = 'date';
@@ -2173,7 +2176,7 @@
                 });
 
                 return {
-                    allBills, loading, selectedYear, searchQuery, agencySearch, selectedAgency,
+                    CURRENT_SESSION, allBills, loading, selectedYear, searchQuery, agencySearch, selectedAgency,
                     showAgencyList, sponsorSearch, selectedSponsor, showSponsorList, filterBroad, filterNarrow, filterRating, activeBill, showAboutModal,
                     showFilterDrawer, drawerReady, activeFilterCount, sortBy,
                     filteredAgencies, uniqueSponsors, filteredSponsors, uniqueBroadSubjects, uniqueNarrowSubjects, filteredBills,
